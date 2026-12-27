@@ -16,6 +16,12 @@
 
 - 📑 **Publications**:  
 
+
+**FFBA: Feed-Forward Bundle Adjustment**  
+*International Conference on Learning Representations (ICLR), 2027* · *First Author*  
+🔗 [Paper]() / [Code]()
+
+---
 **IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion**  
 *Pattern Recognition (PR), 2027* · *First Author*  
 🔗 [Paper](https://www.sciencedirect.com/science/article/pii/S0031320326023101) / [Code](https://github.com/Kylesesa/IDFusion)
