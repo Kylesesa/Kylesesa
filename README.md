@@ -16,6 +16,9 @@
 
 - 📑 **Publications**:  
 
+**IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion**  
+*Pattern Recognition (PR), 2027* · *First Author*  
+🔗 [Paper](https://www.sciencedirect.com/science/article/pii/S0031320326023101) / [Code](https://github.com/Kylesesa/IDFusion)
 
 **A Robust Deep Retinex Decomposition Network Leveraging a Novel Synthetic Dataset for Low-Light Image Enhancement**  
 *IEEE International Conference on Multimedia & Expo Workshop (ICMEW), 2025* · *First Author*  
