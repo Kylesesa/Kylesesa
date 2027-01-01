@@ -19,7 +19,7 @@
 
 **FFBA: Feed-Forward Bundle Adjustment**  
 *International Conference on Learning Representations (ICLR), 2027* · *First Author*  
-🔗 [Paper]() / [Code]()
+🔗 [Paper]() / [Code](https://github.com/Kylesesa/FFBA)
 
 ---
 **IDFusion: Illumination-guided dual-branch learning for infrared and visible image fusion**  
